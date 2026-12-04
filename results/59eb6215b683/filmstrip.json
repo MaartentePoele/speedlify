@@ -1,47 +1,47 @@
 {
-  "timestamp": 1796304404638,
+  "timestamp": 1796407132051,
   "height": 498,
   "width": 250,
-  "settledAt": 926,
+  "settledAt": 751,
   "throttlingMethod": "devtools",
   "markers": {
     "ttfb": 1127,
-    "fcp": 696,
-    "lcp": 696
+    "fcp": 689,
+    "lcp": 689
   },
   "frames": [
     {
-      "timing": 463,
-      "file": "a04ac8b6a16b.jpg"
+      "timing": 375,
+      "file": "29755303a5a3.jpg"
     },
     {
-      "timing": 926,
-      "file": "98ca0cf2de6b.jpg"
+      "timing": 751,
+      "file": "02c866c9cae5.jpg"
     },
     {
-      "timing": 1389,
-      "file": "98ca0cf2de6b.jpg"
+      "timing": 1126,
+      "file": "02c866c9cae5.jpg"
     },
     {
-      "timing": 1852,
-      "file": "98ca0cf2de6b.jpg"
+      "timing": 1502,
+      "file": "1f5381d613e4.jpg"
     },
     {
-      "timing": 2315,
-      "file": "98ca0cf2de6b.jpg"
+      "timing": 1877,
+      "file": "1f5381d613e4.jpg"
     },
     {
-      "timing": 2778,
-      "file": "98ca0cf2de6b.jpg"
+      "timing": 2252,
+      "file": "1f5381d613e4.jpg"
     },
     {
-      "timing": 3241,
-      "file": "b719e6101544.jpg"
+      "timing": 2628,
+      "file": "1f5381d613e4.jpg"
     },
     {
-      "timing": 3704,
-      "file": "b1fd934130d1.jpg"
+      "timing": 3003,
+      "file": "8573cec77d98.jpg"
     }
   ],
-  "final": "b1fd934130d1.jpg"
+  "final": "8573cec77d98.jpg"
 }
